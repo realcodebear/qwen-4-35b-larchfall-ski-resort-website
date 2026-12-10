@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Larchfall mark">
+  <path d="M0 36.5 L11.5 18 L19 29.5 L23.5 22.5 L40 36.5 Z" fill="#2E5D8A" opacity=".22"/>
+  <g fill="#C8962E">
+    <path d="M20 2.5 L25.2 10.6 H14.8 Z"/>
+    <path d="M20 8.2 L27 19.4 H13 Z"/>
+    <path d="M20 15 L29.2 29.6 H10.8 Z"/>
+    <rect x="18.85" y="27" width="2.3" height="9.5" rx="1.15"/>
+  </g>
+</svg>

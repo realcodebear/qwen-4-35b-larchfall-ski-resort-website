@@ -1,0 +1,11 @@
+Read CLAUDE.md and PROMPT.md first. This is your second pass on the website in site/.
+
+Step 1 - make your media yourself. You now have the Higgsfield tools. Generate exactly the media you listed in site/MEDIA.json, using your own prompts:
+- images: model nano_banana_3, resolution 2k, the aspect_ratio from MEDIA.json (one generate_image_batch call for all images is best), then jobs_wait until done.
+- clips: model seedance_2_5, mode t2v, resolution 720p, duration 5, generate_audio false, the aspect_ratio from MEDIA.json, then wait until done.
+- download every result with curl -sL -o into the exact file path from MEDIA.json (site/media/...). Check the files exist with ls.
+Hard budget: at most 10 images and 2 clips, one try each; regenerate at most 2 images in total if one is clearly wrong. Never more clips. Check the balance once before you start.
+
+Step 2 - put the real media in the site: replace every placeholder with the real images and the two video clips, choose the best crops (object-position), make sure text stays readable on top of them. Look at each image you generated (Read the file) before you place it.
+
+Step 3 - polish the whole site hard: take desktop (1440x900, 1280x720) and phone (390x844) screenshots of every section and all three pages, find everything that looks cheap, cramped, misaligned or broken, and fix it. Zero console errors. Finish with a short summary, including the media you generated.

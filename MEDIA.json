@@ -1,0 +1,80 @@
+{
+  "images": [
+    {
+      "file": "media/hero.jpg",
+      "aspect": "16:9",
+      "prompt": "Photorealistic editorial travel photograph of a high alpine valley at first light, seen from a low ridge: a small car-free village of grey stone and dark larch-wood chalets sits in the lower left third, groomed ski runs sweep up pale snowfield slopes in long blue shadow, a dense forest of tall slender larches fills the middle distance, and jagged rocky peaks with a hanging glacier fill the upper right. Cold sunrise sun rakes in from the right, warming only the highest rock while the snow stays blue; a thin haze lies in the valley. Full-frame camera, 35 mm lens, deep focus, calm and vast, subtle film grain. Keep the lower left third quiet and uncluttered so a headline can sit there. No people, no text, no signage, no logos, no watermark.",
+      "used_in": "hero background video poster and fallback image"
+    },
+    {
+      "file": "media/og.jpg",
+      "aspect": "16:9",
+      "prompt": "Photorealistic editorial travel photograph, social share image: a single set of ski tracks curves down an untouched morning slope of deep snow toward a distant stone-and-larch village, framed by two dark larch trunks at the right edge, with snow-covered peaks and soft pink-then-blue alpine light behind. Shot full-frame with a 50 mm lens, shallow depth on the foreground snow crystals, crisp highlights. Composition weighted to the right two thirds so the left third stays empty sky and snow for a wordmark. Cold, clean, premium colour mood: deep navy shadows, warm gold light on the snow. No people, no text, no signage, no logos, no watermark.",
+      "used_in": "Open Graph share image for all three pages"
+    },
+    {
+      "file": "media/summer.jpg",
+      "aspect": "21:9",
+      "prompt": "Photorealistic wide panoramic travel photograph of the same alpine valley in late summer: on the left a clear turquoise mountain lake with a reed shore and a wooden boathouse, in the middle a green meadow with the grey stone and larch village and a mountain railway line, on the right a slope of larches just turning gold rising to bare rock and old snow patches under a high summit. Late afternoon sun from the left, warm light on the meadow, cool blue shadow on the peaks, thin cirrus cloud. Full-frame camera, 24 mm lens, panoramic composition with a clear horizon line low in the frame. Keep the left third calm so text can sit there. No people in the foreground, no text, no signage, no logos, no watermark.",
+      "used_in": "summer teaser band on the home page, summer page hero, and the five panorama crops in the summer gallery strip"
+    },
+    {
+      "file": "media/exp-powder.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial travel photograph, vertical: one skier seen from behind and slightly above, small in frame, dropping into untouched powder between tall larch trees, a plume of snow spraying behind the skis, backlit by low morning sun so the powder glitters. Deep blue shadow in the forest, warm gold light on the snow surface, breath visible in the cold air. Full-frame camera, 35 mm lens, fast shutter, crisp snow crystals. Vertical composition with clean snow in the bottom third. No recognisable face, no text, no signage, no logos, no watermark.",
+      "used_in": "experiences card: Powder & off-piste"
+    },
+    {
+      "file": "media/exp-golden-mile.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial travel photograph, vertical: a wide groomed blue ski run curving through a forest of larch trees whose needles have turned full gold, late afternoon sun streaming horizontally through the trunks and lighting the snow, faint ski tracks in the corduroy. Two tiny skiers far below on the run for scale. Full-frame camera, 50 mm lens, warm gold and cool blue palette, soft lens flare at the top. Vertical composition with the run leading the eye down through the frame. No text, no signage, no logos, no watermark.",
+      "used_in": "experiences card: The Golden Mile"
+    },
+    {
+      "file": "media/exp-night.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial travel photograph, vertical: a floodlit ski run at night, tall warm lamps lining the edge of a groomed slope, light pooling on the snow and falling into a dark larch forest beyond, deep navy sky with cold stars, a few distant skiers as small silhouettes under the lights. Long exposure feel, crisp highlights on the snow, warm gold pools of light against blue-black shadow. Full-frame camera, 24 mm lens. Vertical composition with the lit slope running up through the frame. No text, no signage, no logos, no watermark.",
+      "used_in": "experiences card: Night skiing on the Lantern Run"
+    },
+    {
+      "file": "media/exp-snowcubs.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial travel photograph, vertical: a small group of young children in bright ski suits and helmets, seen from behind, learning to ski on a wide gentle green slope with a friendly instructor slightly ahead of them, soft midday light on clean snow, a few larch trees and the village rooftops far in the background. Colours kept muted except the children's clothing. Full-frame camera, 35 mm lens, shallow depth of field on the children. Warm, calm, family mood. No recognisable faces, no text, no signage, no logos, no watermark.",
+      "used_in": "experiences card: Snow Cubs & ski school"
+    },
+    {
+      "file": "media/exp-hutte.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial food and travel photograph, vertical: a rustic wooden mountain hut terrace at 2,210 metres, seen from just behind a table where a bubbling copper fondue pot steams between two place settings, weathered timber walls and a wool blanket on the bench, and beyond the railing a vast snowfield and glacier valley under a pale blue sky with distant rocky peaks. Late afternoon sun, warm wood tones against cold blue snow, steam catching the light. Full-frame camera, 35 mm lens, shallow depth on the pot. No people, no faces, no text, no signage, no menus, no logos, no watermark.",
+      "used_in": "experiences card: Hütte 2210 dining"
+    },
+    {
+      "file": "media/exp-spa.jpg",
+      "aspect": "4:5",
+      "prompt": "Photorealistic editorial travel photograph, vertical: the interior of a calm alpine spa lined in warm pale timber, a cedar sauna bench and a small stone plunge pool in the foreground, and a large window filling the back of the frame with snow-covered larch forest and falling snow outside. Warm low light inside, cool blue daylight outside, steam in the air, polished wood reflections. Full-frame camera, 28 mm lens, quiet and premium mood, no people. No text, no signage, no logos, no watermark.",
+      "used_in": "experiences card: Spa at The Larch House"
+    },
+    {
+      "file": "media/stay-larch-house.jpg",
+      "aspect": "3:4",
+      "prompt": "Photorealistic editorial travel photograph, vertical: a grand old alpine hotel of grey stone and dark larch wood at blue-hour dusk, warm light glowing from its windows, deep snow on the roof and along the stone steps, a few bare larch trees and the snow-covered village square in front, one distant church spire, and dark peaks behind. Cold blue twilight sky with a last warm band of light on the horizon, smoke from a chimney. Full-frame camera, 35 mm lens, tripod-steady, rich but restrained colour. No people, no text, no signage, no logos, no watermark.",
+      "used_in": "stay section: the big editorial image for The Larch House"
+    }
+  ],
+  "clips": [
+    {
+      "file": "media/clip-hero.mp4",
+      "aspect": "16:9",
+      "seconds": 5,
+      "prompt": "One continuous, calm aerial shot: the camera drifts slowly forward at sunrise about 200 metres above a snow-covered larch forest, moving toward a small stone-and-larch village in the valley below with snow-covered peaks behind it. Far off to the right, one distant skier carves gentle turns down a groomed slope, leaving a thin track. Very slow, steady gimbal motion, no cuts, no zooms, no shakes. Cold blue shadow on the snow with warm sunrise light touching the peaks and the larch tops, thin mist in the valley. Photorealistic, cinematic, silent. No text, no signage, no logos, no watermark, no people close to camera.",
+      "used_in": "hero background video on the home page"
+    },
+    {
+      "file": "media/clip-film.mp4",
+      "aspect": "16:9",
+      "seconds": 5,
+      "prompt": "One continuous cinematic tracking shot, close to the action: a skier in deep powder moves through a forest of tall larch trees backlit by low golden sun, the camera tracks alongside at chest height and slightly behind, snow spraying up in slow motion and sparkling in the light, trunks sweeping past the frame. Shallow depth of field, anamorphic feel, gentle handheld drift, no cuts. Warm gold light through the trees against deep blue forest shadow. Photorealistic, silent. Only the back of the skier is visible, no face, no text, no signage, no logos, no watermark.",
+      "used_in": "the lightbox film opened by the Watch the film button"
+    }
+  ]
+}

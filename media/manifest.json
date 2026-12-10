@@ -1,0 +1,18 @@
+{
+  "images": [
+    { "file": "media/hero.jpg", "ar": "16/9" },
+    { "file": "media/og.jpg", "ar": "16/9" },
+    { "file": "media/summer.jpg", "ar": "21/9" },
+    { "file": "media/exp-powder.jpg", "ar": "4/5" },
+    { "file": "media/exp-golden-mile.jpg", "ar": "4/5" },
+    { "file": "media/exp-night.jpg", "ar": "4/5" },
+    { "file": "media/exp-snowcubs.jpg", "ar": "4/5" },
+    { "file": "media/exp-hutte.jpg", "ar": "4/5" },
+    { "file": "media/exp-spa.jpg", "ar": "4/5" },
+    { "file": "media/stay-larch-house.jpg", "ar": "3/4" }
+  ],
+  "clips": [
+    { "file": "media/clip-hero.mp4", "ar": "16/9" },
+    { "file": "media/clip-film.mp4", "ar": "16/9" }
+  ]
+}
